@@ -1,6 +1,6 @@
 {
- "key": "3cf0b7a2",
- "stars": 31,
+ "key": "56e4a292",
+ "stars": 32,
  "contributions": 1620,
  "repos": 44,
  "followers": 2,
@@ -243,6 +243,15 @@
    "fork": false,
    "stars": 2,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "go2ts",
+   "url": "https://github.com/smtdfc/go2ts",
+   "text": "Go CLI tool that converts Go source code into equivalent TypeScript declarations using the standard library's parser, type checker, and AST.",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
    "topics": []
   },
   {
@@ -533,15 +542,6 @@
     "turtle-js",
     "ui"
    ]
-  },
-  {
-   "name": "go2ts",
-   "url": "https://github.com/smtdfc/go2ts",
-   "text": "Go CLI tool that converts Go source code into equivalent TypeScript declarations using the standard library's parser, type checker, and AST.",
-   "fork": false,
-   "stars": 0,
-   "language": "Go",
-   "topics": []
   },
   {
    "name": "deskify",
