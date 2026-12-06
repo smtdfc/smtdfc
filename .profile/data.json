@@ -1,29 +1,29 @@
 {
- "key": "36606c53",
+ "key": "f9af1a16",
  "stars": 32,
- "contributions": 1663,
+ "contributions": 1674,
  "repos": 44,
  "followers": 2,
  "languages": [
   [
    "Go",
-   1650228
+   1658144
   ],
   [
    "TypeScript",
-   757226
+   866704
   ],
   [
    "Rust",
-   312940
+   345393
   ],
   [
    "HTML",
-   179666
+   180692
   ],
   [
    "CSS",
-   141736
+   141781
   ],
   [
    "Python",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 43,
+    "c": 54,
     "day": 6,
     "today": true
    },
@@ -128,6 +128,15 @@
   "longest": 13
  },
  "pins": [
+  {
+   "name": "nagare",
+   "url": "https://github.com/smtdfc/nagare",
+   "text": "A lightweight, local AI desktop assistant that lives on your machine.",
+   "fork": false,
+   "stars": 2,
+   "language": "Go",
+   "topics": []
+  },
   {
    "name": "contractor",
    "url": "https://github.com/smtdfc/contractor",
@@ -159,11 +168,11 @@
    ]
   },
   {
-   "name": "nagare",
-   "url": "https://github.com/smtdfc/nagare",
-   "text": "A lightweight, local AI desktop assistant that lives on your machine.",
+   "name": "go2ts",
+   "url": "https://github.com/smtdfc/go2ts",
+   "text": "Go CLI tool that converts Go source code into equivalent TypeScript declarations using the standard library's parser, type checker, and AST.",
    "fork": false,
-   "stars": 2,
+   "stars": 1,
    "language": "Go",
    "topics": []
   }
