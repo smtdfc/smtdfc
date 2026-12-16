@@ -1,48 +1,48 @@
 {
- "key": "3094ad3a",
+ "key": "85d45175",
  "stars": 32,
- "contributions": 1875,
- "repos": 45,
+ "contributions": 2347,
+ "repos": 44,
  "followers": 3,
  "languages": [
   [
    "Go",
-   2285805
+   2664220
   ],
   [
    "TypeScript",
-   1083030
+   1321101
   ],
   [
    "Rust",
-   348402
-  ],
-  [
-   "HTML",
-   180692
-  ],
-  [
-   "CSS",
-   142053
+   294268
   ],
   [
    "Python",
    135886
   ],
   [
+   "CSS",
+   129715
+  ],
+  [
    "JavaScript",
    108796
+  ],
+  [
+   "Kotlin",
+   82055
   ]
  ],
  "days": [
   [
    {
-    "c": 27,
+    "c": 52,
     "day": 29,
     "today": false
    },
    {
-    "c": 39,
+    "c": 78,
     "day": 30,
     "today": false
    },
@@ -52,7 +52,7 @@
     "today": false
    },
    {
-    "c": 32,
+    "c": 63,
     "day": 2,
     "today": false
    },
@@ -62,7 +62,7 @@
     "today": false
    },
    {
-    "c": 18,
+    "c": 31,
     "day": 4,
     "today": false
    },
@@ -74,7 +74,7 @@
   ],
   [
    {
-    "c": 56,
+    "c": 110,
     "day": 6,
     "today": false
    },
@@ -89,22 +89,22 @@
     "today": false
    },
    {
-    "c": 79,
+    "c": 158,
     "day": 9,
     "today": false
    },
    {
-    "c": 45,
+    "c": 88,
     "day": 10,
     "today": false
    },
    {
-    "c": 24,
+    "c": 48,
     "day": 11,
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 12,
     "today": false
    }
@@ -121,12 +121,12 @@
     "today": false
    },
    {
-    "c": 26,
+    "c": 72,
     "day": 15,
     "today": false
    },
    {
-    "c": 16,
+    "c": 109,
     "day": 16,
     "today": true
    },
@@ -254,7 +254,7 @@
   {
    "name": "nagare-v2",
    "url": "https://github.com/smtdfc/nagare-v2",
-   "text": "",
+   "text": "https://github.com/smtdfc/nagare/pull/68",
    "fork": false,
    "stars": 1,
    "language": "Go",
@@ -539,15 +539,6 @@
     "turtle-js",
     "ui"
    ]
-  },
-  {
-   "name": "uneti-oop",
-   "url": "https://github.com/smtdfc/uneti-oop",
-   "text": "ĐỀ 13. Hệ thống quản lý vé xem phim",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
   },
   {
    "name": "deskify",
