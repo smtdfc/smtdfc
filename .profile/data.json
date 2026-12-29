@@ -1,21 +1,21 @@
 {
- "key": "8a4bc947",
- "stars": 32,
- "contributions": 2423,
- "repos": 45,
+ "key": "82b6402c",
+ "stars": 29,
+ "contributions": 2453,
+ "repos": 43,
  "followers": 3,
  "languages": [
   [
-   "Go",
-   2786608
+   "TypeScript",
+   474363
   ],
   [
-   "TypeScript",
-   1362275
+   "Go",
+   447908
   ],
   [
    "Rust",
-   340764
+   221238
   ],
   [
    "Python",
@@ -23,7 +23,7 @@
   ],
   [
    "CSS",
-   129715
+   120291
   ],
   [
    "JavaScript",
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 26,
     "today": false
    }
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 30,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,13 +132,13 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 13
  },
  "pins": [
   {
    "name": "nagare",
-   "url": "https://github.com/smtdfc/nagare",
+   "url": "https://github.com/nagare-agent/nagare",
    "text": "A lightweight, local AI desktop assistant that lives on your machine.",
    "fork": false,
    "stars": 2,
@@ -201,15 +205,6 @@
    ]
   },
   {
-   "name": "nagare",
-   "url": "https://github.com/smtdfc/nagare",
-   "text": "A lightweight, local AI desktop assistant that lives on your machine.",
-   "fork": false,
-   "stars": 2,
-   "language": "Go",
-   "topics": []
-  },
-  {
    "name": "crusty",
    "url": "https://github.com/smtdfc/crusty",
    "text": "Crusty is an AI Agent built with Rust that integrates the AI proxy.",
@@ -238,15 +233,6 @@
    "name": "go2ts",
    "url": "https://github.com/smtdfc/go2ts",
    "text": "Go CLI tool that converts Go source code into equivalent TypeScript declarations using the standard library's parser, type checker, and AST.",
-   "fork": false,
-   "stars": 1,
-   "language": "Go",
-   "topics": []
-  },
-  {
-   "name": "nagare-v2",
-   "url": "https://github.com/smtdfc/nagare-v2",
-   "text": "https://github.com/smtdfc/nagare/pull/68",
    "fork": false,
    "stars": 1,
    "language": "Go",
